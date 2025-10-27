@@ -62,3 +62,13 @@ button:hover {
 .btn-resta { background: #f44336; color: white; }
 .btn-multiplicacion { background: #ff9800; color: white; }
 .btn-division { background: #2196F3; color: white; }
+
+.footer {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 14px;
+    padding: 10px;
+}
